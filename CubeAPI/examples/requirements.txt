@@ -1,8 +1,8 @@
-anyio==4.12.1
+anyio @ https://patch.socket.dev/patch/pypi/anyio/4.12.1/f6cc49bb-3782-45c3-80bf-e6d9d575b0c1/c2f72431-26bc-487b-949a-dfbe69942ce1/anyio-4.12.1-py3-none-any.whl#sha256=a45882e5b0df0dc4024ffc96d3c66b0eddee540dbe37956f276f1ba6c0d78df5
 playwright>=1.40.0
 attrs==25.4.0
 bracex==2.6
-certifi==2026.2.25
+certifi @ https://patch.socket.dev/patch/pypi/certifi/2026.2.25/da672fa0-423c-458c-9f7d-d0111fc69ed1/b7a2d2f6-2b99-4406-899b-a385dae68b1c/certifi-2026.2.25-py3-none-any.whl#sha256=b11e03e7cf9e6fc396a9bea532acea02078aecd29c0b370e074d2e4bdedfcb40
 dockerfile-parse==2.0.1
 e2b==2.15.2
 e2b-code-interpreter==2.4.1
